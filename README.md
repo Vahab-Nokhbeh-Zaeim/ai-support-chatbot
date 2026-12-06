@@ -25,18 +25,39 @@ User message ──► TF-IDF retriever ──► top FAQ entries
               system prompt + context + history ──► LLM ──► answer + sources
 ```
 
-## Getting Started
+## Quick Start
+
+Requires Python 3.10 or newer. The app starts in **offline mode** when `OPENAI_API_KEY` is unset or empty; it uses the local FAQ and does not call an LLM provider. A key is optional.
+
+### Windows (PowerShell)
+
+```powershell
+git clone https://github.com/Vahab-Nokhbeh-Zaeim/ai-support-chatbot.git
+cd ai-support-chatbot
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+$env:OPENAI_API_KEY = ""
+python -m uvicorn app.main:app --reload
+```
+
+If PowerShell blocks virtual-environment activation, run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in that terminal, then activate again. This changes the policy only for the current PowerShell process.
+
+### Linux
 
 ```bash
 git clone https://github.com/Vahab-Nokhbeh-Zaeim/ai-support-chatbot.git
 cd ai-support-chatbot
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-uvicorn app.main:app --reload
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+unset OPENAI_API_KEY
+python -m uvicorn app.main:app --reload
 ```
 
-Open http://127.0.0.1:8000 for the bilingual chat page, or http://127.0.0.1:8000/docs for the interactive API docs. The chat page uses the same `/chat`, `/health` and session-reset endpoints as the API.
+Open http://127.0.0.1:8000 for the bilingual chat page, http://127.0.0.1:8000/health to confirm the service reports `"mode":"offline"`, and http://127.0.0.1:8000/docs for interactive API documentation. The chat page uses the same `/chat`, `/health` and session-reset endpoints as the API.
+
+By default, questions with no matching FAQ entry are written to `data/unanswered.jsonl` on the local machine. To disable that log for the current terminal session, set `UNANSWERED_LOG` to an empty value before starting the app: `$env:UNANSWERED_LOG = ""` in PowerShell, or `export UNANSWERED_LOG=""` in Linux.
 
 ### Configuration
 
@@ -70,8 +91,6 @@ curl -X POST http://127.0.0.1:8000/chat \
   "mode": "offline"
 }
 ```
-
-### Persian example
 
 ```bash
 curl -X POST http://127.0.0.1:8000/chat \
