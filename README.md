@@ -18,11 +18,22 @@ A customer-support chatbot API built with **FastAPI**. It answers questions from
 
 ## How It Works
 
-```
-User message ──► TF-IDF retriever ──► top FAQ entries
-                                            │
-                                            ▼
-              system prompt + context + history ──► LLM ──► answer + sources
+```mermaid
+flowchart TD
+    A[Chat page or API client] --> B[POST /chat]
+    B --> C[Validate and normalize the message]
+    C --> D[TF-IDF search over FAQ questions and answers]
+    D --> E{FAQ matches found?}
+    E -->|Yes| H{LLM configured?}
+    E -->|No| F{Unanswered log enabled?}
+    F -->|Yes| G[Append question to unanswered.jsonl]
+    F -->|No| H
+    G --> H
+    H -->|No| I[Offline: return best FAQ answer or fallback]
+    H -->|Yes| J[Build prompt with FAQ context and session history]
+    J --> K[LLM creates a grounded answer]
+    I --> L[Return answer, sources, and mode]
+    K --> L
 ```
 
 ## Quick Start
