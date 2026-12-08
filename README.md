@@ -16,6 +16,12 @@ A customer-support chatbot API built with **FastAPI**. It answers questions from
 - Input validation with Pydantic, auto-generated OpenAPI docs
 - Docker support and automated tests
 
+## Demo
+
+![Chat demo with fictional content](docs/assets/chat-demo.svg)
+
+This preview uses a made-up order-tracking question and contains no customer information.
+
 ## How It Works
 
 ```mermaid

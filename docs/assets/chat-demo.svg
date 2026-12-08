@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+  <title id="title">Support chatbot demo</title>
+  <desc id="description">A fictional Persian order-tracking question and an offline support answer.</desc>
+  <rect width="1200" height="720" fill="#eef2f8"/>
+  <rect x="40" y="32" width="1120" height="76" rx="18" fill="#ffffff"/>
+  <circle cx="1100" cy="70" r="22" fill="#dfe9ff"/>
+  <text x="1100" y="78" text-anchor="middle" font-size="25" fill="#3157a4">✳</text>
+  <text x="1060" y="68" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="22" font-weight="700" fill="#17233a">همراه پشتیبانی</text>
+  <text x="1060" y="91" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="13" fill="#71809a">پاسخ‌گو، هر زمان</text>
+  <rect x="62" y="51" width="120" height="38" rx="19" fill="#e6f4ec"/>
+  <circle cx="82" cy="70" r="5" fill="#30845c"/>
+  <text x="160" y="75" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="14" fill="#286b4d">حالت آفلاین</text>
+  <rect x="40" y="130" width="1120" height="540" rx="22" fill="#ffffff"/>
+  <rect x="40" y="130" width="420" height="540" rx="22" fill="#17233a"/>
+  <text x="420" y="190" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="16" fill="#a9c5ff">پشتیبانی هوشمند</text>
+  <text x="420" y="242" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="31" font-weight="700" fill="#ffffff">چطور می‌توانیم</text>
+  <text x="420" y="282" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="31" font-weight="700" fill="#ffffff">کمکتان کنیم؟</text>
+  <text x="420" y="330" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="15" fill="#c5cede">پرسش خود را بنویسید تا از راهنمای</text>
+  <text x="420" y="356" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="15" fill="#c5cede">پشتیبانی پاسخ بگیرید.</text>
+  <text x="420" y="424" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="14" fill="#a9c5ff">پرسش پیشنهادی</text>
+  <rect x="68" y="444" width="350" height="52" rx="12" fill="#263654"/>
+  <text x="392" y="476" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="15" fill="#ffffff">چطور سفارشم را پیگیری کنم؟</text>
+  <text x="420" y="620" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="13" fill="#aab5c9">اطلاعات ساختگی برای نمایش رابط کاربری</text>
+  <text x="1110" y="176" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="18" font-weight="700" fill="#17233a">گفت‌وگو با دستیار</text>
+  <text x="1110" y="201" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="13" fill="#73809a">پاسخ‌ها بر اساس راهنمای پشتیبانی</text>
+  <line x1="485" y1="222" x2="1115" y2="222" stroke="#e8edf4"/>
+  <rect x="690" y="250" width="410" height="66" rx="16" fill="#e9effb"/>
+  <text x="1075" y="290" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="16" fill="#253957">چطور سفارشم را پیگیری کنم؟</text>
+  <text x="1090" y="339" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="12" fill="#8792a5">همین حالا</text>
+  <rect x="500" y="366" width="600" height="150" rx="16" fill="#f7f8fb" stroke="#e8edf4"/>
+  <text x="1070" y="405" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="15" fill="#263957">بعد از ارسال سفارش، کد رهگیری برایتان پیامک می‌شود.</text>
+  <text x="1070" y="435" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="15" fill="#263957">وضعیت سفارش را در صفحهٔ «سفارش‌های من» هم می‌توانید ببینید.</text>
+  <rect x="920" y="464" width="150" height="32" rx="9" fill="#e4ecfb"/>
+  <text x="1055" y="485" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="12" fill="#3157a4">منابع پاسخ (۱)</text>
+  <rect x="500" y="554" width="610" height="58" rx="13" fill="#ffffff" stroke="#dce3ed"/>
+  <text x="1065" y="589" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="14" fill="#8994a6">پیامتان را اینجا بنویسید…</text>
+  <rect x="512" y="563" width="84" height="40" rx="10" fill="#3157a4"/>
+  <text x="554" y="589" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="14" fill="#ffffff">ارسال ↑</text>
+</svg>
