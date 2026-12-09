@@ -4,29 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b2c">
-  <meta name="description" content="گفت‌وگو با دستیار پشتیبانی هوشمند">
-  <title>دستیار پشتیبانی | گفتگو</title>
+  <meta name="description" content="گفت‌وگو با دستیار پشتیبانی هوشمند" data-i18n-content="description">
+  <title data-i18n="pageTitle">دستیار پشتیبانی | گفت‌وگو</title>
   <link rel="stylesheet" href="/static/chat.css">
 </head>
 <body>
   <main class="app-shell">
     <header class="topbar">
-      <a class="brand" href="/" aria-label="صفحه اصلی">
+      <a class="brand" href="/" aria-label="صفحه اصلی" data-i18n-aria="home">
         <span class="brand-mark" aria-hidden="true">✳</span>
         <span><strong data-i18n="brand">همراه پشتیبانی</strong><small data-i18n="brandNote">پاسخ‌گو، هر زمان</small></span>
       </a>
       <div class="topbar-actions">
         <span class="mode-pill" id="mode-pill" data-i18n="connecting">در حال اتصال…</span>
-        <button class="icon-button" id="language-toggle" type="button" aria-label="Switch language">EN</button>
+        <button class="icon-button" id="language-toggle" type="button" aria-label="تغییر زبان" data-i18n-aria="switchLanguage">EN</button>
       </div>
     </header>
 
-    <section class="chat-layout" aria-label="Support chat">
+    <section class="chat-layout" aria-label="گفت‌وگوی پشتیبانی" data-i18n-aria="supportChat">
       <aside class="intro-panel">
         <span class="eyebrow" data-i18n="eyebrow">پشتیبانی هوشمند</span>
         <h1 data-i18n="headline">چطور می‌توانیم کمکتان کنیم؟</h1>
         <p data-i18n="intro">سؤالتان را بنویسید؛ دستیار از راهنمای پشتیبانی پاسخ می‌دهد و اگر مطمئن نباشد، صادقانه می‌گوید.</p>
-        <div class="quick-questions" aria-label="Suggested questions">
+        <div class="quick-questions" aria-label="پرسش‌های پیشنهادی" data-i18n-aria="suggestedQuestions">
           <p data-i18n="suggestions">برای شروع، یکی از این‌ها را بپرسید</p>
           <button type="button" class="suggestion" data-question-fa="چطور سفارشم را پیگیری کنم؟" data-question-en="How can I track my order?">چطور سفارشم را پیگیری کنم؟ <span aria-hidden="true">↗</span></button>
           <button type="button" class="suggestion" data-question-fa="شرایط مرجوعی کالا چیست؟" data-question-en="What is your return policy?">شرایط مرجوعی کالا چیست؟ <span aria-hidden="true">↗</span></button>
@@ -35,7 +35,7 @@
         <p class="privacy-note"><span aria-hidden="true">◉</span> <span data-i18n="privacy">پرسش‌های بی‌پاسخ برای بهبود راهنمای پشتیبانی ثبت می‌شوند.</span></p>
       </aside>
 
-      <section class="chat-card" aria-label="Chat window">
+      <section class="chat-card" aria-label="پنجرهٔ گفت‌وگو" data-i18n-aria="chatWindow">
         <div class="chat-card-head">
           <div class="assistant-avatar" aria-hidden="true">✳</div>
           <div><strong data-i18n="assistant">دستیار پشتیبانی</strong><span class="online"><i></i><span data-i18n="online">آماده پاسخ‌گویی</span></span></div>
@@ -51,7 +51,7 @@
         <form class="composer" id="chat-form">
           <label class="visually-hidden" for="message-input" data-i18n="inputLabel">پیام شما</label>
           <textarea id="message-input" name="message" rows="1" maxlength="1000" required placeholder="پیامتان را اینجا بنویسید…" data-i18n-placeholder="placeholder"></textarea>
-          <button class="send-button" id="send-button" type="submit" aria-label="Send message"><span data-i18n="send">ارسال</span><span aria-hidden="true">↑</span></button>
+          <button class="send-button" id="send-button" type="submit" aria-label="ارسال پیام" data-i18n-aria="sendMessage"><span data-i18n="send">ارسال</span><span aria-hidden="true">↑</span></button>
         </form>
         <p class="composer-note" data-i18n="composerNote">Enter برای ارسال · Shift + Enter برای خط جدید</p>
       </section>

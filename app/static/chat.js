@@ -1,6 +1,6 @@
 const copy = {
-  fa: { brand: 'همراه پشتیبانی', brandNote: 'پاسخ‌گو، هر زمان', connecting: 'در حال اتصال…', offline: 'حالت آفلاین', llm: 'پشتیبانی هوشمند آنلاین', unavailable: 'ارتباط برقرار نشد', eyebrow: 'پشتیبانی هوشمند', headline: 'چطور می‌توانیم کمکتان کنیم؟', intro: 'سؤالتان را بنویسید؛ دستیار از راهنمای پشتیبانی پاسخ می‌دهد و اگر مطمئن نباشد، صادقانه می‌گوید.', suggestions: 'برای شروع، یکی از این‌ها را بپرسید', privacy: 'متن پرسش‌هایی که در راهنما پاسخی ندارند ذخیره می‌شود؛ اطلاعات حساس ننویسید.', assistant: 'دستیار پشتیبانی', online: 'آماده پاسخ‌گویی', newChat: 'گفت‌وگوی تازه', welcome: 'سلام! من دستیار پشتیبانی هستم. درباره سفارش، ارسال یا محصولات هر سؤالی دارید بپرسید.', now: 'همین حالا', inputLabel: 'پیام شما', placeholder: 'پیامتان را اینجا بنویسید…', send: 'ارسال', composerNote: 'Enter برای ارسال · Shift + Enter برای خط جدید', footer: 'پاسخ‌ها بر اساس اطلاعات راهنمای پشتیبانی ارائه می‌شوند.', apiDocs: 'مستندات API', typing: 'در حال نوشتن…', error: 'پاسخی دریافت نشد. اتصال را بررسی کنید و دوباره تلاش کنید.', sources: 'منابع پاسخ', clearError: 'گفت‌وگو پاک نشد؛ دوباره تلاش کنید.', resetWelcome: 'گفت‌وگوی تازه شروع شد. چطور می‌توانم کمکتان کنم؟' },
-  en: { brand: 'Support Companion', brandNote: 'Here whenever you need us', connecting: 'Connecting…', offline: 'Offline mode', llm: 'AI support online', unavailable: 'Connection unavailable', eyebrow: 'AI SUPPORT', headline: 'How can we help you today?', intro: 'Ask a question and the assistant will answer from the support guide. If it is unsure, it will say so.', suggestions: 'Try asking one of these', privacy: 'Unmatched question text is stored; do not include sensitive information.', assistant: 'Support assistant', online: 'Ready to help', newChat: 'New chat', welcome: 'Hi! I’m your support assistant. Ask me about orders, shipping, or products.', now: 'Just now', inputLabel: 'Your message', placeholder: 'Write your message here…', send: 'Send', composerNote: 'Enter to send · Shift + Enter for a new line', footer: 'Answers are based on the support knowledge base.', apiDocs: 'API docs', typing: 'Thinking…', error: 'No response received. Check your connection and try again.', sources: 'Answer sources', clearError: 'The conversation could not be cleared. Please try again.', resetWelcome: 'A new conversation has started. How can I help?' }
+  fa: { pageTitle: 'دستیار پشتیبانی | گفت‌وگو', description: 'گفت‌وگو با دستیار پشتیبانی هوشمند', home: 'صفحه اصلی', switchLanguage: 'تغییر زبان', supportChat: 'گفت‌وگوی پشتیبانی', suggestedQuestions: 'پرسش‌های پیشنهادی', chatWindow: 'پنجرهٔ گفت‌وگو', sendMessage: 'ارسال پیام', brand: 'همراه پشتیبانی', brandNote: 'پاسخ‌گو، هر زمان', connecting: 'در حال اتصال…', offline: 'حالت آفلاین', llm: 'پشتیبانی هوشمند آنلاین', unavailable: 'ارتباط برقرار نشد', eyebrow: 'پشتیبانی هوشمند', headline: 'چطور می‌توانیم کمکتان کنیم؟', intro: 'سؤالتان را بنویسید؛ دستیار از راهنمای پشتیبانی پاسخ می‌دهد و اگر مطمئن نباشد، صادقانه می‌گوید.', suggestions: 'برای شروع، یکی از این‌ها را بپرسید', privacy: 'متن پرسش‌هایی که در راهنما پاسخی ندارند ذخیره می‌شود؛ اطلاعات حساس ننویسید.', assistant: 'دستیار پشتیبانی', online: 'آماده پاسخ‌گویی', newChat: 'گفت‌وگوی تازه', welcome: 'سلام! من دستیار پشتیبانی هستم. درباره سفارش، ارسال یا محصولات هر سؤالی دارید بپرسید.', now: 'همین حالا', inputLabel: 'پیام شما', placeholder: 'پیامتان را اینجا بنویسید…', send: 'ارسال', composerNote: 'Enter برای ارسال · Shift + Enter برای خط جدید', footer: 'پاسخ‌ها بر اساس اطلاعات راهنمای پشتیبانی ارائه می‌شوند.', apiDocs: 'مستندات API', typing: 'در حال نوشتن…', error: 'پاسخی دریافت نشد. اتصال را بررسی کنید و دوباره تلاش کنید.', sources: 'منابع پاسخ', clearError: 'گفت‌وگو پاک نشد؛ دوباره تلاش کنید.', resetWelcome: 'گفت‌وگوی تازه شروع شد. چطور می‌توانم کمکتان کنم؟' },
+  en: { pageTitle: 'Support Assistant | Chat', description: 'Chat with the customer support assistant', home: 'Home', switchLanguage: 'Change language', supportChat: 'Support chat', suggestedQuestions: 'Suggested questions', chatWindow: 'Chat window', sendMessage: 'Send message', brand: 'Support Companion', brandNote: 'Here whenever you need us', connecting: 'Connecting…', offline: 'Offline mode', llm: 'AI support online', unavailable: 'Connection unavailable', eyebrow: 'AI SUPPORT', headline: 'How can we help you today?', intro: 'Ask a question and the assistant will answer from the support guide. If it is unsure, it will say so.', suggestions: 'Try asking one of these', privacy: 'Unmatched question text is stored; do not include sensitive information.', assistant: 'Support assistant', online: 'Ready to help', newChat: 'New chat', welcome: 'Hi! I’m your support assistant. Ask me about orders, shipping, or products.', now: 'Just now', inputLabel: 'Your message', placeholder: 'Write your message here…', send: 'Send', composerNote: 'Enter to send · Shift + Enter for a new line', footer: 'Answers are based on the support knowledge base.', apiDocs: 'API docs', typing: 'Thinking…', error: 'No response received. Check your connection and try again.', sources: 'Answer sources', clearError: 'The conversation could not be cleared. Please try again.', resetWelcome: 'A new conversation has started. How can I help?' }
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -13,6 +13,7 @@ const modePill = $('#mode-pill');
 let language = 'fa';
 let sessionId = newSessionId();
 let busy = false;
+let mode = 'connecting';
 
 function newSessionId() {
   return globalThis.crypto?.randomUUID?.() ?? `chat-${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -24,6 +25,10 @@ function translate() {
   document.documentElement.dir = language === 'fa' ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i18n]').forEach((element) => { element.textContent = text(element.dataset.i18n); });
   document.querySelectorAll('[data-i18n-placeholder]').forEach((element) => { element.placeholder = text(element.dataset.i18nPlaceholder); });
+  document.querySelectorAll('[data-i18n-content]').forEach((element) => { element.setAttribute('content', text(element.dataset.i18nContent)); });
+  document.querySelectorAll('[data-i18n-aria]').forEach((element) => { element.setAttribute('aria-label', text(element.dataset.i18nAria)); });
+  document.title = text('pageTitle');
+  modePill.textContent = text(mode);
   document.querySelectorAll('.suggestion').forEach((button) => { button.firstChild.textContent = language === 'fa' ? button.dataset.questionFa : button.dataset.questionEn; });
   $('#language-toggle').textContent = language === 'fa' ? 'EN' : 'فا';
 }
@@ -54,6 +59,11 @@ function addMessage(content, role, sources = []) {
   return article;
 }
 
+function setMode(value) {
+  mode = value;
+  modePill.textContent = text(value);
+}
+
 function setBusy(value) {
   busy = value;
   sendButton.disabled = value;
@@ -81,7 +91,7 @@ async function sendMessage(value) {
     const reply = await response.json();
     typing.remove();
     addMessage(reply.answer, 'assistant', reply.sources ?? []);
-    modePill.textContent = reply.mode === 'llm' ? text('llm') : text('offline');
+    setMode(reply.mode);
   } catch {
     typing.remove();
     errorBox.textContent = text('error');
@@ -118,5 +128,5 @@ $('#reset-chat').addEventListener('click', async () => {
 
 translate();
 fetch('/health').then((response) => response.ok ? response.json() : Promise.reject()).then((health) => {
-  modePill.textContent = health.mode === 'llm' ? text('llm') : text('offline');
-}).catch(() => { modePill.textContent = text('unavailable'); });
+  setMode(health.mode);
+}).catch(() => { setMode('unavailable'); });

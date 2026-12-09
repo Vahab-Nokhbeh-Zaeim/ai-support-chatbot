@@ -7,7 +7,7 @@ A customer-support chatbot API built with **FastAPI**. It answers questions from
 ## Features
 
 - **RAG pipeline**: TF-IDF retrieval over a JSON knowledge base, implemented from scratch
-- **Persian and English**: a bilingual FAQ, Persian text normalization (Arabic ي/ك, half-spaces, Persian digits, plural endings) and replies in the customer's language
+- **Persian and English**: bilingual chat UI and FAQ, Persian text normalization (Arabic ي/ك, half-spaces, Persian digits, plural endings) and replies in the customer's language. The Persian UI uses locally installed B Titr, with Vazirmatn as a fallback
 - Works with **any OpenAI-compatible API** (OpenAI, local models, other providers)
 - **Offline mode**: without an API key the bot answers with the best matching FAQ entry
 - Short per-session conversation memory
