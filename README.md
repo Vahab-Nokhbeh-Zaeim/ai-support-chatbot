@@ -76,6 +76,17 @@ Open http://127.0.0.1:8000 for the bilingual chat page, http://127.0.0.1:8000/he
 
 By default, questions with no matching FAQ entry are written to `data/unanswered.jsonl` on the local machine. To disable that log for the current terminal session, set `UNANSWERED_LOG` to an empty value before starting the app: `$env:UNANSWERED_LOG = ""` in PowerShell, or `export UNANSWERED_LOG=""` in Linux.
 
+## Modes and data handling
+
+| Mode | When it is used | What happens |
+|---|---|---|
+| `offline` | `OPENAI_API_KEY` is empty or unset | The app searches the local FAQ and returns its best matching answer. If nothing matches, it returns a fixed fallback. No LLM provider is called. |
+| `llm` | `OPENAI_API_KEY` is set | The app sends the current question, matching FAQ context, and up to six recent conversation messages to the endpoint in `OPENAI_BASE_URL` (OpenAI by default). Conversation history stays in memory and is cleared by restarting the app or using the reset endpoint. |
+
+When a question has no FAQ match, the original question text, detected language, and timestamp are written to `data/unanswered.jsonl` by default. This file is local and git-ignored; it does not include a session ID. It can still contain personal information if someone types it into chat. Set `UNANSWERED_LOG` to an empty value to disable logging. Clearing a chat session does not remove a logged question.
+
+All request, response, and log examples in this README are fictional. Do not use real customer details, passwords, or payment information in sample requests.
+
 ### Configuration
 
 | Variable | Default | Description |
@@ -98,7 +109,7 @@ By default, questions with no matching FAQ entry are written to `data/unanswered
 ```bash
 curl -X POST http://127.0.0.1:8000/chat \
   -H "Content-Type: application/json" \
-  -d '{"message": "Can I return a product?", "session_id": "user-1"}'
+  -d '{"message": "Can I return a product?", "session_id": "demo-session"}'
 ```
 
 ```json
