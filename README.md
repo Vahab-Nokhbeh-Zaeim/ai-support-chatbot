@@ -146,6 +146,8 @@ When the retriever finds no matching FAQ entry, the original message is appended
 
 `GET /unanswered` groups questions that differ only in spelling, punctuation or keyboard (`كارت هديه` and `کارت هدیه دارید؟` count as one) and lists the most frequent first:
 
+For the FAQ JSON format, bilingual entry examples, and a safe editing workflow, see [FAQ authoring guide](docs/faq-authoring.md).
+
 ```json
 {
   "total": 3,
