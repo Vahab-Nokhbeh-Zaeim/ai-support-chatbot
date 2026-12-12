@@ -15,6 +15,23 @@ The FAQ is a JSON array. Each item must have a `question` and an `answer`, both 
 ]
 ```
 
+## Persian and English examples
+
+The included `data/faq.json` contains the following fictional shipping policy in both languages:
+
+| Language | Example question | FAQ answer |
+|---|---|---|
+| English | `How long does shipping take?` | Orders inside Iran are delivered in 2 to 4 business days. Express delivery in Tehran takes 24 hours. |
+| فارسی | `ارسال سفارش چقدر طول می‌کشد؟` | سفارش‌های داخل ایران ظرف ۲ تا ۴ روز کاری ارسال می‌شوند. ارسال اکسپرس در تهران ۲۴ ساعته است. |
+
+These are sample policies only. Replace them with information approved by the store owner before using the chatbot with customers.
+
+## What offline mode returns
+
+When `OPENAI_API_KEY` is unset or empty, the service stays in `offline` mode and does not call an LLM provider. It searches the local FAQ and returns the answer from the best matching entry, along with that entry's question in `sources`. For example, asking `How long does shipping take?` returns the English answer above. A Persian question such as `ارسال سفارش چقدر طول می‌کشد؟` returns the Persian answer above.
+
+If the search finds no matching FAQ entry, offline mode returns a fixed fallback in the language of the question. When an LLM is configured, the retrieved FAQ entries are sent as context and the model writes the reply; it may rephrase the answer. In both modes, check `sources` to see which FAQ questions were retrieved.
+
 ## Writing useful entries
 
 - Add one clear question and a direct, complete answer for each topic.
