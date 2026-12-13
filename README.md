@@ -22,6 +22,8 @@ A customer-support chatbot API built with **FastAPI**. It answers questions from
 
 This preview uses a made-up order-tracking question and contains no customer information.
 
+Follow the [offline demo scenario](docs/demo-scenario.md) to ask one fictional question in English and one in Persian.
+
 ## How It Works
 
 ```mermaid
