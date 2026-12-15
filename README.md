@@ -99,6 +99,8 @@ All request, response, and log examples in this README are fictional. Do not use
 | `FAQ_PATH` | `data/faq.json` | Path to the knowledge base |
 | `UNANSWERED_LOG` | `data/unanswered.jsonl` | Where unanswered questions are saved. Set it to an empty value to turn the log off |
 
+For safe local and host configuration, including how to keep API keys out of Git, see the [configuration guide](docs/configuration.md).
+
 ## API
 
 | Method | Path | Description |
