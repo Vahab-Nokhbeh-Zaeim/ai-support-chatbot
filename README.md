@@ -18,11 +18,15 @@ A customer-support chatbot API built with **FastAPI**. It answers questions from
 
 ## Demo
 
-![Chat demo with fictional content](docs/assets/chat-demo.svg)
+![Bilingual support chatbot demo using fictional messages](docs/assets/chat-demo.svg)
 
-This preview uses a made-up order-tracking question and contains no customer information.
+The screenshot and walkthrough use fictional questions and contain no customer information. The walkthrough demonstrates one English question and one Persian question in offline mode.
 
-Follow the [offline demo scenario](docs/demo-scenario.md) to ask one fictional question in English and one in Persian.
+1. Start the app using the steps in [Quick Start](#quick-start).
+2. Follow the [offline demo scenario](docs/demo-scenario.md) to ask one fictional question in English and one in Persian.
+3. Use the [configuration guide](docs/configuration.md) to enable an OpenAI-compatible provider when you want to demonstrate LLM mode.
+
+Report a problem in [Issues](https://github.com/Vahab-Nokhbeh-Zaeim/ai-support-chatbot/issues) or [open a new issue](https://github.com/Vahab-Nokhbeh-Zaeim/ai-support-chatbot/issues/new).
 
 ## How It Works
 
