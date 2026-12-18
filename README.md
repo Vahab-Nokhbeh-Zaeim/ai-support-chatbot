@@ -168,6 +168,10 @@ For the FAQ JSON format, bilingual entry examples, and a safe editing workflow, 
 
 Each entry stores the original message text, its detected language and a UTC timestamp. Session IDs are not stored, but message text is kept as submitted and may contain personal information. Do not include passwords, payment details or other sensitive information in chat messages. Set `UNANSWERED_LOG` to an empty value to disable the log. The log file is git-ignored, and `DELETE /chat/{session_id}` clears only in-memory conversation history; it does not erase logged questions.
 
+## Next release draft
+
+The [next-release notes draft](docs/release-notes-draft.md) summarizes current capabilities and follow-up work. It is a planning document, not a released version or release date.
+
 ## Docker
 
 ```bash
