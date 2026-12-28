@@ -4,12 +4,15 @@ This walkthrough uses fictional store questions and the local FAQ. It works with
 
 ## Start the app offline
 
-Leave `OPENAI_API_KEY` unset or empty, then start the app:
+In PowerShell, leave `OPENAI_API_KEY` empty and turn off unanswered-question logging for this demo, then start the app:
 
 ```powershell
 $env:OPENAI_API_KEY = ""
+$env:UNANSWERED_LOG = ""
 python -m uvicorn app.main:app --reload
 ```
+
+These settings apply only to this PowerShell window. The app stays offline and does not write demo questions to a local log file.
 
 In a second terminal, check the current mode:
 

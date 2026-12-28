@@ -20,7 +20,7 @@ A customer-support chatbot API built with **FastAPI**. It answers questions from
 
 ![Bilingual support chatbot demo using fictional messages](docs/assets/chat-demo.svg)
 
-The screenshot and walkthrough use fictional questions and contain no customer information. The walkthrough demonstrates one English question and one Persian question in offline mode.
+The screenshot and walkthrough use fictional questions and contain no customer information. The walkthrough demonstrates one English question and one Persian question in offline mode, with unanswered-question logging disabled for the demo.
 
 1. Start the app using the steps in [Quick Start](#quick-start).
 2. Follow the [offline demo scenario](docs/demo-scenario.md) to ask one fictional question in English and one in Persian.
