@@ -107,6 +107,8 @@ For safe local and host configuration, including how to keep API keys out of Git
 
 ## API
 
+The examples below use fictional messages and offline mode. Never include API keys in request bodies or committed files; for LLM mode, configure the key outside Git as described in the [configuration and secret handling guide](docs/configuration.md).
+
 | Method | Path | Description |
 |---|---|---|
 | `GET` | `/health` | Service status and mode (`llm` or `offline`) |
@@ -176,8 +178,10 @@ The [next-release notes draft](docs/release-notes-draft.md) summarizes current c
 
 ```bash
 docker build -t ai-support-chatbot .
-docker run -p 8000:8000 -e OPENAI_API_KEY=your-key ai-support-chatbot
+docker run -p 8000:8000 ai-support-chatbot
 ```
+
+This command runs offline. To enable LLM mode, provide the API key through a local ignored environment file or your host's secret settings; see the [configuration guide](docs/configuration.md).
 
 ## Running Tests
 
