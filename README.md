@@ -22,6 +22,8 @@ A customer-support chatbot API built with **FastAPI**. It answers questions from
 
 The screenshot and walkthrough use fictional questions and contain no customer information. The walkthrough demonstrates one English question and one Persian question in offline mode, with unanswered-question logging disabled for the demo.
 
+For a compact live presentation with run, health, sample prompts, expected answers and cleanup steps, see [How to Demo the Chatbot](docs/how-to-demo.md).
+
 1. Start the app using the steps in [Quick Start](#quick-start).
 2. Follow the [offline demo scenario](docs/demo-scenario.md) to ask one fictional question in English and one in Persian.
 3. Use the [configuration guide](docs/configuration.md) to enable an OpenAI-compatible provider when you want to demonstrate LLM mode.
